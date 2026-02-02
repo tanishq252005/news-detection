@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="{{ url_for('static', filename='dashboard.css') }}">
+    <script src="{{ url_for('static', filename='dashboard.js') }}" defer></script>
+</head>
+
+<body>
+
+<div class="navbar">
+    <h1>AI SYSTEM</h1>
+    <a href="/login">Logout</a>
+</div>
+
+<div class="container">
+
+    <div class="card">
+        <h2>Fake News Detector</h2>
+        <textarea id="fakeInput" placeholder="Paste news text..."></textarea>
+        <button onclick="checkFake()">Check</button>
+        <p id="fakeResult"></p>
+    </div>
+
+    <div class="card">
+        <h2>AI Detection</h2>
+        <textarea id="aiInput" placeholder="Paste text..."></textarea>
+        <button onclick="checkAI()">Check</button>
+        <p id="aiResult"></p>
+    </div>
+
+</div>
+
+
+<div class="container">
+
+    <div class="card wide">
+        <h2>Upload Any File</h2>
+        <input type="file" id="uploadFile">
+        <button onclick="uploadFile()">Upload & Analyze</button>
+
+        <h3>Results:</h3>
+        <p id="fileFake"></p>
+        <p id="fileAI"></p>
+
+        <h4>Extracted Text Preview:</h4>
+        <textarea id="fileText" readonly></textarea>
+    </div>
+
+</div>
+
+</body>
+</html>
